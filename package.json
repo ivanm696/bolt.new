@@ -54,13 +54,15 @@
     "@xterm/addon-fit": "^0.10.0",
     "@xterm/addon-web-links": "^0.11.0",
     "@xterm/xterm": "^5.5.0",
-    "ai": "^5.0.52",
+    "ai": "^3.3.4",
     "date-fns": "^3.6.0",
     "diff": "^5.2.2",
     "framer-motion": "^11.2.12",
     "isbot": "^4.1.0",
+    "isomorphic-dompurify": "^2.26.0",
     "istextorbinary": "^9.5.0",
     "jose": "^5.6.3",
+    "marked": "^15.0.12",
     "nanostores": "^0.10.3",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
@@ -96,7 +98,7 @@
     "vite-tsconfig-paths": "^4.3.2",
     "vitest": "^2.1.9",
     "wrangler": "^3.114.17",
-    "zod": "^3.23.8"
+    "zod": "^3.25.76"
   },
   "resolutions": {
     "@typescript-eslint/utils": "^8.0.0-alpha.30"

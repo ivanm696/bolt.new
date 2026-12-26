@@ -8,6 +8,7 @@ interface AssistantMessageProps {
 export const AssistantMessage = memo(({ content }: AssistantMessageProps) => {
   return (
     <div className="overflow-hidden w-full">
+      {/* `Markdown` sanitizes embedded HTML with rehype-sanitize */}
       <Markdown html>{content}</Markdown>
     </div>
   );
