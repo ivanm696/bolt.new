@@ -21,7 +21,7 @@ export function UserMessage({ content }: UserMessageProps) {
     const cleaned = content.replace(modificationsRegex, '').trim();
 
     // Convert markdown -> HTML
-    const rawHtml = marked.parse(cleaned);
+    const rawHtml = marked.parse(cleaned, { async: false });
 
     // Sanitize produced HTML. Configure allowed tags if you want stricter policy.
     return DOMPurify.sanitize(rawHtml);

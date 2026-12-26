@@ -1,0 +1,11 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+  # Run pnpm through Corepack so the version pinned in package.json is used even where
+  # pnpm is not on the PATH. The install is a quick no-op when dependencies are already there.
+  command = "corepack pnpm install --frozen-lockfile && corepack pnpm run build"
+  publish = "build/client"
+
+[build.environment]
+  # Let Corepack download pnpm without asking for confirmation
+  COREPACK_ENABLE_DOWNLOAD_PROMPT = "0"
